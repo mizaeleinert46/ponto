@@ -1,0 +1,1130 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Pack 600 Graficos de Ponto Cruz</title>
+  <meta name="description" content="Pagina de vendas para pack com 600 graficos de ponto cruz em PDF.">
+  <style>
+    :root {
+      --ink: #19151f;
+      --muted: #5f5868;
+      --paper: #fffaf5;
+      --soft: #f7efe8;
+      --line: #e8d9ca;
+      --rose: #cc3e61;
+      --rose-dark: #9f2344;
+      --sun: #f6c144;
+      --mint: #5cae8d;
+      --blue: #4269aa;
+      --cream: #fff7e9;
+      --white: #ffffff;
+      --shadow: 0 20px 50px rgba(42, 25, 35, .14);
+      --radius: 8px;
+    }
+
+    * { box-sizing: border-box; }
+
+    html {
+      scroll-behavior: smooth;
+    }
+
+    body {
+      margin: 0;
+      color: var(--ink);
+      background: var(--paper);
+      font-family: Arial, Helvetica, sans-serif;
+      line-height: 1.55;
+    }
+
+    a { color: inherit; }
+
+    img, svg { max-width: 100%; display: block; }
+
+    figure {
+      margin: 0;
+    }
+
+    .topbar {
+      background: var(--rose);
+      color: var(--white);
+      text-align: center;
+      font-weight: 800;
+      padding: 12px 16px;
+      font-size: 14px;
+      text-transform: uppercase;
+    }
+
+    .section {
+      padding: 74px 20px;
+    }
+
+    .section.tight {
+      padding-top: 48px;
+      padding-bottom: 48px;
+    }
+
+    .wrap {
+      width: min(1120px, 100%);
+      margin: 0 auto;
+    }
+
+    .hero {
+      color: var(--white);
+      padding: 68px 20px 52px;
+      background:
+        linear-gradient(110deg, rgba(25,21,31,.94), rgba(99,35,62,.88)),
+        repeating-linear-gradient(0deg, transparent 0 20px, rgba(255,255,255,.11) 20px 21px),
+        repeating-linear-gradient(90deg, transparent 0 20px, rgba(255,255,255,.11) 20px 21px);
+    }
+
+    .hero-grid {
+      display: grid;
+      grid-template-columns: minmax(0, 1.02fr) minmax(320px, .98fr);
+      gap: 42px;
+      align-items: center;
+    }
+
+    .eyebrow {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      width: fit-content;
+      color: #281414;
+      background: var(--sun);
+      font-size: 13px;
+      font-weight: 900;
+      text-transform: uppercase;
+      padding: 7px 11px;
+      border-radius: 999px;
+      margin-bottom: 18px;
+    }
+
+    h1, h2, h3, p {
+      margin-top: 0;
+    }
+
+    h1 {
+      font-size: clamp(34px, 5vw, 62px);
+      line-height: 1.02;
+      margin-bottom: 18px;
+      letter-spacing: 0;
+    }
+
+    h2 {
+      font-size: clamp(28px, 4vw, 44px);
+      line-height: 1.12;
+      text-align: center;
+      margin-bottom: 16px;
+      letter-spacing: 0;
+    }
+
+    h3 {
+      font-size: 22px;
+      line-height: 1.2;
+      margin-bottom: 10px;
+      letter-spacing: 0;
+    }
+
+    .lead {
+      font-size: 20px;
+      color: rgba(255,255,255,.9);
+      margin-bottom: 22px;
+    }
+
+    .sublead {
+      max-width: 740px;
+      margin: 0 auto 34px;
+      text-align: center;
+      color: var(--muted);
+      font-size: 18px;
+    }
+
+    .hero-points {
+      display: grid;
+      gap: 10px;
+      margin: 24px 0;
+      padding: 0;
+      list-style: none;
+    }
+
+    .hero-points li, .check-list li {
+      display: flex;
+      align-items: flex-start;
+      gap: 10px;
+    }
+
+    .check {
+      flex: 0 0 auto;
+      width: 22px;
+      height: 22px;
+      border-radius: 999px;
+      background: var(--mint);
+      color: var(--white);
+      display: inline-grid;
+      place-items: center;
+      font-weight: 900;
+      line-height: 1;
+      margin-top: 1px;
+    }
+
+    .cta-row {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 14px;
+      align-items: center;
+      margin-top: 26px;
+    }
+
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      min-height: 56px;
+      padding: 16px 24px;
+      border: 0;
+      border-radius: 999px;
+      background: linear-gradient(180deg, #32c982, #158f58);
+      color: var(--white);
+      text-decoration: none;
+      text-align: center;
+      font-weight: 900;
+      text-transform: uppercase;
+      box-shadow: 0 14px 26px rgba(21, 143, 88, .28);
+      transition: transform .18s ease, box-shadow .18s ease;
+    }
+
+    .btn:hover {
+      transform: translateY(-2px);
+      box-shadow: 0 18px 32px rgba(21, 143, 88, .34);
+    }
+
+    .btn.secondary {
+      color: var(--ink);
+      background: var(--sun);
+      box-shadow: 0 12px 24px rgba(246, 193, 68, .28);
+    }
+
+    .micro {
+      color: rgba(255,255,255,.78);
+      font-size: 14px;
+      margin: 0;
+    }
+
+    .stats {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 14px;
+      margin-top: 28px;
+    }
+
+    .stat {
+      background: rgba(255,255,255,.12);
+      border: 1px solid rgba(255,255,255,.2);
+      border-radius: var(--radius);
+      padding: 14px;
+      text-align: center;
+    }
+
+    .stat b {
+      display: block;
+      color: var(--sun);
+      font-size: 28px;
+      line-height: 1;
+    }
+
+    .band {
+      background: var(--white);
+    }
+
+    .cards {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 18px;
+      margin-top: 34px;
+    }
+
+    .card {
+      background: var(--white);
+      border: 1px solid var(--line);
+      border-radius: var(--radius);
+      padding: 22px;
+      box-shadow: 0 12px 26px rgba(58, 43, 31, .06);
+    }
+
+    .card .icon {
+      width: 44px;
+      height: 44px;
+      border-radius: 8px;
+      display: grid;
+      place-items: center;
+      background: var(--soft);
+      color: var(--rose);
+      font-size: 24px;
+      margin-bottom: 14px;
+    }
+
+    .models-carousel {
+      overflow: hidden;
+      margin-top: 34px;
+      padding: 8px 0 4px;
+      -webkit-mask-image: linear-gradient(90deg, transparent, #000 7%, #000 93%, transparent);
+      mask-image: linear-gradient(90deg, transparent, #000 7%, #000 93%, transparent);
+    }
+
+    .models-track {
+      display: flex;
+      width: max-content;
+      gap: 16px;
+      animation: models-scroll 46s linear infinite;
+      will-change: transform;
+    }
+
+    .models-carousel:hover .models-track {
+      animation-play-state: paused;
+    }
+
+    .model-slide {
+      flex: 0 0 clamp(240px, 30vw, 330px);
+      border: 1px solid var(--line);
+      border-radius: var(--radius);
+      background: var(--white);
+      box-shadow: 0 12px 24px rgba(58, 43, 31, .08);
+      overflow: hidden;
+    }
+
+    .model-slide img {
+      width: 100%;
+      height: clamp(240px, 30vw, 330px);
+      object-fit: contain;
+      background: #fffdfa;
+    }
+
+    .model-slide figcaption {
+      min-height: 52px;
+      display: flex;
+      align-items: center;
+      padding: 10px 12px;
+      color: var(--ink);
+      font-size: 14px;
+      font-weight: 800;
+      line-height: 1.2;
+    }
+
+    @keyframes models-scroll {
+      from { transform: translateX(0); }
+      to { transform: translateX(calc(-50% - 8px)); }
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      .models-track {
+        animation: none;
+      }
+    }
+
+    .split {
+      display: grid;
+      grid-template-columns: .9fr 1.1fr;
+      gap: 42px;
+      align-items: center;
+    }
+
+    .hero-showcase {
+      display: grid;
+      gap: 14px;
+    }
+
+    .hero-main-photo,
+    .real-photo {
+      overflow: hidden;
+      border-radius: var(--radius);
+      border: 1px solid rgba(255,255,255,.28);
+      background: var(--white);
+      box-shadow: var(--shadow);
+    }
+
+    .hero-main-photo img,
+    .real-photo img {
+      width: 100%;
+      height: auto;
+      display: block;
+      object-fit: contain;
+      background: #fffdfa;
+    }
+
+    .hero-main-photo img {
+      height: clamp(280px, 34vw, 420px);
+    }
+
+    .hero-thumbs {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 12px;
+    }
+
+    .real-gallery {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 12px;
+    }
+
+    .hero-thumbs .real-photo img {
+      height: clamp(104px, 11vw, 150px);
+    }
+
+    .real-gallery {
+      margin-top: 18px;
+    }
+
+    .real-gallery .real-photo img {
+      height: clamp(150px, 17vw, 210px);
+    }
+
+    .visual-panel {
+      border-radius: var(--radius);
+      border: 1px solid var(--line);
+      background: var(--white);
+      padding: 18px;
+      box-shadow: var(--shadow);
+    }
+
+    .check-list {
+      list-style: none;
+      padding: 0;
+      margin: 22px 0 0;
+      display: grid;
+      gap: 12px;
+    }
+
+    .highlight {
+      background: linear-gradient(180deg, #fff7e9, #fff);
+      border-top: 1px solid var(--line);
+      border-bottom: 1px solid var(--line);
+    }
+
+    .ideal-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 18px;
+      margin-top: 34px;
+    }
+
+    .receive {
+      background: var(--ink);
+      color: var(--white);
+    }
+
+    .receive .sublead { color: rgba(255,255,255,.75); }
+
+    .receive-grid {
+      display: grid;
+      grid-template-columns: .95fr 1.05fr;
+      gap: 28px;
+      align-items: stretch;
+      margin-top: 34px;
+    }
+
+    .receive .card {
+      background: rgba(255,255,255,.08);
+      border-color: rgba(255,255,255,.14);
+      color: var(--white);
+      box-shadow: none;
+    }
+
+    .receive .check-list li {
+      color: rgba(255,255,255,.9);
+    }
+
+    .bonus-grid {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 18px;
+      margin-top: 34px;
+    }
+
+    .bonus {
+      position: relative;
+      overflow: hidden;
+    }
+
+    .bonus:before {
+      content: attr(data-bonus);
+      display: inline-block;
+      color: var(--white);
+      background: var(--rose);
+      padding: 5px 9px;
+      border-radius: 999px;
+      font-size: 12px;
+      font-weight: 900;
+      margin-bottom: 16px;
+    }
+
+    .price-zone {
+      background:
+        linear-gradient(180deg, rgba(255,247,233,.96), rgba(255,250,245,.96)),
+        repeating-linear-gradient(45deg, rgba(204,62,97,.12) 0 10px, transparent 10px 20px);
+    }
+
+    .offer-grid {
+      display: grid;
+      grid-template-columns: .86fr 1.14fr;
+      gap: 22px;
+      align-items: stretch;
+      margin-top: 34px;
+    }
+
+    .plan {
+      background: var(--white);
+      border: 1px solid var(--line);
+      border-radius: var(--radius);
+      padding: 26px;
+      box-shadow: var(--shadow);
+      position: relative;
+    }
+
+    .plan.featured {
+      border: 3px solid var(--rose);
+      transform: translateY(-10px);
+    }
+
+    .popular {
+      position: absolute;
+      top: -18px;
+      left: 50%;
+      transform: translateX(-50%);
+      background: var(--rose);
+      color: var(--white);
+      border-radius: 999px;
+      padding: 9px 16px;
+      font-weight: 900;
+      white-space: nowrap;
+      box-shadow: 0 12px 22px rgba(204,62,97,.22);
+    }
+
+    .old-price {
+      color: var(--muted);
+      margin: 18px 0 0;
+    }
+
+    .old-price s { color: var(--rose); }
+
+    .price {
+      font-size: clamp(44px, 6vw, 70px);
+      color: var(--rose);
+      font-weight: 900;
+      line-height: 1;
+      margin: 6px 0 8px;
+    }
+
+    .installments {
+      color: var(--muted);
+      margin-bottom: 18px;
+    }
+
+    .scarcity {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      color: #442a06;
+      background: #fff0b7;
+      border: 1px solid #efd16a;
+      padding: 8px 10px;
+      border-radius: 999px;
+      font-size: 13px;
+      font-weight: 800;
+      margin-bottom: 18px;
+    }
+
+    .testimonials {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 18px;
+      margin-top: 34px;
+    }
+
+    .quote {
+      font-size: 17px;
+    }
+
+    .person {
+      margin-top: 18px;
+      color: var(--muted);
+      font-weight: 700;
+    }
+
+    .guarantee {
+      background: var(--blue);
+      color: var(--white);
+    }
+
+    .guarantee .wrap {
+      display: grid;
+      grid-template-columns: 220px 1fr;
+      gap: 34px;
+      align-items: center;
+    }
+
+    .seal {
+      width: 200px;
+      height: 200px;
+      border-radius: 999px;
+      background: var(--white);
+      color: var(--blue);
+      display: grid;
+      place-items: center;
+      text-align: center;
+      padding: 24px;
+      box-shadow: inset 0 0 0 10px #dce8ff, 0 18px 30px rgba(0,0,0,.18);
+      font-weight: 900;
+      text-transform: uppercase;
+    }
+
+    .steps {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 18px;
+      margin-top: 34px;
+    }
+
+    .step-number {
+      width: 38px;
+      height: 38px;
+      border-radius: 999px;
+      display: grid;
+      place-items: center;
+      background: var(--rose);
+      color: var(--white);
+      font-weight: 900;
+      margin-bottom: 14px;
+    }
+
+    .faq {
+      max-width: 860px;
+      margin: 34px auto 0;
+    }
+
+    details {
+      background: var(--white);
+      border: 1px solid var(--line);
+      border-radius: var(--radius);
+      padding: 18px 20px;
+      margin-bottom: 12px;
+    }
+
+    summary {
+      cursor: pointer;
+      font-weight: 900;
+    }
+
+    details p {
+      color: var(--muted);
+      margin: 12px 0 0;
+    }
+
+    .final-cta {
+      background: var(--rose-dark);
+      color: var(--white);
+      text-align: center;
+    }
+
+    .final-cta p {
+      max-width: 740px;
+      margin: 0 auto 24px;
+      color: rgba(255,255,255,.84);
+      font-size: 18px;
+    }
+
+    footer {
+      background: #151318;
+      color: rgba(255,255,255,.72);
+      text-align: center;
+      padding: 28px 20px;
+      font-size: 13px;
+    }
+
+    @media (max-width: 920px) {
+      .hero-grid,
+      .split,
+      .receive-grid,
+      .offer-grid,
+      .guarantee .wrap {
+        grid-template-columns: 1fr;
+      }
+
+      .cards,
+      .ideal-grid,
+      .bonus-grid,
+      .testimonials,
+      .steps {
+        grid-template-columns: repeat(2, 1fr);
+      }
+
+      .plan.featured {
+        transform: none;
+      }
+
+      .guarantee .wrap {
+        justify-items: center;
+        text-align: center;
+      }
+
+      .hero-main-photo img {
+        max-height: 360px;
+      }
+    }
+
+    @media (max-width: 620px) {
+      .section {
+        padding: 56px 16px;
+      }
+
+      .hero {
+        padding: 46px 16px 38px;
+      }
+
+      .cards,
+      .ideal-grid,
+      .bonus-grid,
+      .testimonials,
+      .steps,
+      .stats,
+      .hero-thumbs,
+      .real-gallery {
+        grid-template-columns: 1fr;
+      }
+
+      .models-carousel {
+        -webkit-mask-image: none;
+        mask-image: none;
+      }
+
+      .models-track {
+        gap: 12px;
+        animation-duration: 56s;
+      }
+
+      .model-slide {
+        flex-basis: min(86vw, 320px);
+      }
+
+      .model-slide img {
+        height: min(86vw, 320px);
+      }
+
+      .hero-main-photo img,
+      .hero-thumbs .real-photo img,
+      .real-gallery .real-photo img {
+        height: min(78vw, 360px);
+      }
+
+      .cta-row,
+      .btn {
+        width: 100%;
+      }
+
+      .btn {
+        padding-left: 18px;
+        padding-right: 18px;
+      }
+    }
+  </style>
+  <script>
+    window.pixelId = "6a2f46474325d1f1c1f03bbf";
+    var a = document.createElement("script");
+    a.setAttribute("async", "");
+    a.setAttribute("defer", "");
+    a.setAttribute("src", "https://cdn.utmify.com.br/scripts/pixel/pixel.js");
+    document.head.appendChild(a);
+  </script>
+  <script
+    src="https://cdn.utmify.com.br/scripts/utms/latest.js"
+    data-utmify-prevent-xcod-sck
+    data-utmify-prevent-subids
+    async
+    defer
+  ></script>
+</head>
+<body>
+  <div class="topbar">Oferta especial disponivel apenas hoje: acesso imediato ao pack digital</div>
+
+  <header class="hero">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="eyebrow">Pack completo em PDF</span>
+        <h1>600 graficos de ponto cruz prontos para imprimir em casa e comecar a bordar hoje</h1>
+        <p class="lead">Escolha o modelo, abra o PDF, imprima e use no mesmo dia. Tudo organizado para voce parar de perder tempo procurando grafico e ir direto para o bordado.</p>
+        <ul class="hero-points">
+          <li><span class="check">✓</span><span>Receba em PDF e imprima em casa quando quiser.</span></li>
+          <li><span class="check">✓</span><span>Modelos organizados para escolher rapido, sem bagunca.</span></li>
+          <li><span class="check">✓</span><span>Perfeito para bordar, presentear, vender ou atender encomendas.</span></li>
+        </ul>
+        <div class="cta-row">
+          <a class="btn" href="#oferta">Quero meu pack agora</a>
+          <p class="micro">Entrega digital. Acesso rapido. Garantia de 7 dias.</p>
+        </div>
+      </div>
+
+      <div class="hero-showcase" aria-label="Amostras reais de graficos de ponto cruz">
+        <figure class="hero-main-photo">
+          <img src="https://images.squarespace-cdn.com/content/v1/690147894daad61a8dcada77/816fe1d3-057d-4518-bc34-cca4041e995d/photo_2026-06-02_08-52-04.jpg?format=700w" srcset="https://images.squarespace-cdn.com/content/v1/690147894daad61a8dcada77/816fe1d3-057d-4518-bc34-cca4041e995d/photo_2026-06-02_08-52-04.jpg?format=500w 500w, https://images.squarespace-cdn.com/content/v1/690147894daad61a8dcada77/816fe1d3-057d-4518-bc34-cca4041e995d/photo_2026-06-02_08-52-04.jpg?format=700w 700w" sizes="(max-width: 920px) 100vw, 44vw" alt="Amostra grande de grafico de ponto cruz" decoding="async" fetchpriority="high" width="700" height="700">
+        </figure>
+        <div class="hero-thumbs">
+          <figure class="real-photo">
+            <img src="https://images.squarespace-cdn.com/content/v1/690147894daad61a8dcada77/683a9684-59a9-40bb-8f0c-eab6d244a31c/photo_1_2026-05-16_18-07-13.jpg?format=300w" alt="Amostra vertical de grafico de ponto cruz" loading="lazy" decoding="async" fetchpriority="low" width="300" height="360">
+          </figure>
+          <figure class="real-photo">
+            <img src="https://images.squarespace-cdn.com/content/v1/690147894daad61a8dcada77/2092b00e-0fee-48f5-afe1-d81285d69c7b/photo_2026-01-21_11-56-05.jpg?format=300w" alt="Amostra de modelo para bordado em ponto cruz" loading="lazy" decoding="async" fetchpriority="low" width="300" height="180">
+          </figure>
+        </div>
+        <div class="stats">
+          <div class="stat"><b>600+</b><span>graficos</span></div>
+          <div class="stat"><b>5</b><span>apostilas</span></div>
+          <div class="stat"><b>PDF</b><span>acesso digital</span></div>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section class="section band">
+      <div class="wrap">
+        <h2>Modelos prontos para voce escolher e imprimir</h2>
+        <p class="sublead">Veja alguns estilos do pack. A proposta e simples: abrir o arquivo, escolher o grafico, imprimir e comecar o trabalho sem complicacao.</p>
+        <div class="models-carousel" aria-label="Carrossel automatico com modelos de graficos de ponto cruz">
+          <div class="models-track">
+            <figure class="model-slide">
+              <img src="https://images.squarespace-cdn.com/content/v1/690147894daad61a8dcada77/0e215c00-c5a7-47e9-aabe-1e77a5ddf44c/photo_2026-01-21_16-07-40.jpg?format=500w" alt="Modelo de grafico infantil em ponto cruz" loading="lazy" decoding="async" fetchpriority="low" width="500" height="429">
+              <figcaption>Infantil e divertido</figcaption>
+            </figure>
+            <figure class="model-slide">
+              <img src="https://images.squarespace-cdn.com/content/v1/690147894daad61a8dcada77/d5780e54-79c8-4860-b9b2-43852ee1e82b/photo_2026-01-26_16-50-42.jpg?format=500w" alt="Modelo colorido de grafico de ponto cruz" loading="lazy" decoding="async" fetchpriority="low" width="500" height="429">
+              <figcaption>Modelos coloridos</figcaption>
+            </figure>
+            <figure class="model-slide">
+              <img src="https://images.squarespace-cdn.com/content/v1/690147894daad61a8dcada77/43602f16-7da4-4f3d-a071-96295dae03e8/photo_2025-12-29_17-02-26.jpg?format=500w" alt="Modelo de ponto cruz para presente" loading="lazy" decoding="async" fetchpriority="low" width="500" height="375">
+              <figcaption>Ideias para presentear</figcaption>
+            </figure>
+            <figure class="model-slide">
+              <img src="https://images.squarespace-cdn.com/content/v1/690147894daad61a8dcada77/37ebab07-926a-447a-9b07-27e0554b4d97/photo_2026-01-07_11-19-10.jpg?format=500w" alt="Modelo tematico de grafico de ponto cruz" loading="lazy" decoding="async" fetchpriority="low" width="500" height="345">
+              <figcaption>Temas variados</figcaption>
+            </figure>
+            <figure class="model-slide">
+              <img src="https://images.squarespace-cdn.com/content/v1/690147894daad61a8dcada77/439a1119-6afa-4e69-9828-8806023ecbd6/photo_2026-01-22_13-56-59.jpg?format=500w" alt="Modelo de grafico para bordar e vender" loading="lazy" decoding="async" fetchpriority="low" width="500" height="333">
+              <figcaption>Para encomendas</figcaption>
+            </figure>
+            <figure class="model-slide">
+              <img src="https://images.squarespace-cdn.com/content/v1/690147894daad61a8dcada77/4d05801f-6510-4453-8dbf-2f816f6222f2/photo_2026-01-18_15-42-46.jpg?format=500w" alt="Modelo personalizado de ponto cruz" loading="lazy" decoding="async" fetchpriority="low" width="500" height="300">
+              <figcaption>Personalizados</figcaption>
+            </figure>
+
+            <figure class="model-slide" aria-hidden="true">
+              <img src="https://images.squarespace-cdn.com/content/v1/690147894daad61a8dcada77/0e215c00-c5a7-47e9-aabe-1e77a5ddf44c/photo_2026-01-21_16-07-40.jpg?format=500w" alt="" loading="lazy" decoding="async" fetchpriority="low" width="500" height="429">
+              <figcaption>Infantil e divertido</figcaption>
+            </figure>
+            <figure class="model-slide" aria-hidden="true">
+              <img src="https://images.squarespace-cdn.com/content/v1/690147894daad61a8dcada77/d5780e54-79c8-4860-b9b2-43852ee1e82b/photo_2026-01-26_16-50-42.jpg?format=500w" alt="" loading="lazy" decoding="async" fetchpriority="low" width="500" height="429">
+              <figcaption>Modelos coloridos</figcaption>
+            </figure>
+            <figure class="model-slide" aria-hidden="true">
+              <img src="https://images.squarespace-cdn.com/content/v1/690147894daad61a8dcada77/43602f16-7da4-4f3d-a071-96295dae03e8/photo_2025-12-29_17-02-26.jpg?format=500w" alt="" loading="lazy" decoding="async" fetchpriority="low" width="500" height="375">
+              <figcaption>Ideias para presentear</figcaption>
+            </figure>
+            <figure class="model-slide" aria-hidden="true">
+              <img src="https://images.squarespace-cdn.com/content/v1/690147894daad61a8dcada77/37ebab07-926a-447a-9b07-27e0554b4d97/photo_2026-01-07_11-19-10.jpg?format=500w" alt="" loading="lazy" decoding="async" fetchpriority="low" width="500" height="345">
+              <figcaption>Temas variados</figcaption>
+            </figure>
+            <figure class="model-slide" aria-hidden="true">
+              <img src="https://images.squarespace-cdn.com/content/v1/690147894daad61a8dcada77/439a1119-6afa-4e69-9828-8806023ecbd6/photo_2026-01-22_13-56-59.jpg?format=500w" alt="" loading="lazy" decoding="async" fetchpriority="low" width="500" height="333">
+              <figcaption>Para encomendas</figcaption>
+            </figure>
+            <figure class="model-slide" aria-hidden="true">
+              <img src="https://images.squarespace-cdn.com/content/v1/690147894daad61a8dcada77/4d05801f-6510-4453-8dbf-2f816f6222f2/photo_2026-01-18_15-42-46.jpg?format=500w" alt="" loading="lazy" decoding="async" fetchpriority="low" width="500" height="300">
+              <figcaption>Personalizados</figcaption>
+            </figure>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section band">
+      <div class="wrap">
+        <h2>Feito para ser pratico do inicio ao fim</h2>
+        <p class="sublead">Nada de depender de imagem ruim, grafico incompleto ou arquivo perdido. Voce recebe tudo em PDF, organizado e pronto para usar.</p>
+        <div class="cards">
+          <article class="card">
+            <div class="icon">✚</div>
+            <h3>Escolha rapido</h3>
+            <p>Abra as apostilas, encontre um tema e separe o grafico que quer usar.</p>
+          </article>
+          <article class="card">
+            <div class="icon">▦</div>
+            <h3>Imprima em casa</h3>
+            <p>Use sua impressora comum ou leve o PDF para imprimir quando preferir.</p>
+          </article>
+          <article class="card">
+            <div class="icon">⎙</div>
+            <h3>Use no mesmo dia</h3>
+            <p>Recebeu o acesso, abriu o PDF e ja pode comecar seu proximo bordado.</p>
+          </article>
+          <article class="card">
+            <div class="icon">↗</div>
+            <h3>Valor real no dia a dia</h3>
+            <p>Mais modelos prontos para presentes, encomendas e pecas para vender.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section highlight">
+      <div class="wrap">
+        <div>
+          <h2 style="text-align:left">Quando quiser bordar, o grafico ja esta pronto</h2>
+          <p>Voce nao precisa desenhar, adaptar ou ficar procurando em varios lugares. O pack entrega modelos prontos em PDF para imprimir, consultar e usar sempre que precisar.</p>
+          <ul class="check-list">
+            <li><span class="check">✓</span><span>Escolha um grafico sem perder tempo.</span></li>
+            <li><span class="check">✓</span><span>Imprima a pagina que vai usar.</span></li>
+            <li><span class="check">✓</span><span>Separe linhas e tecido com mais facilidade.</span></li>
+            <li><span class="check">✓</span><span>Comece uma peca nova no mesmo dia.</span></li>
+          </ul>
+          <div class="cta-row">
+            <a class="btn secondary" href="#oferta">Ver oferta de hoje</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section band">
+      <div class="wrap">
+        <h2>Esse pack e para quem quer praticidade</h2>
+        <div class="ideal-grid">
+          <article class="card">
+            <h3>Ter modelos sempre a mao</h3>
+            <p>Abra o PDF e escolha o proximo grafico sem ficar procurando.</p>
+          </article>
+          <article class="card">
+            <h3>Produzir pecas para vender</h3>
+            <p>Use os graficos em panos de prato, toalhas, quadros e lembrancinhas.</p>
+          </article>
+          <article class="card">
+            <h3>Imprimir apenas o que precisa</h3>
+            <p>Escolha uma pagina, imprima e use no seu ritmo.</p>
+          </article>
+          <article class="card">
+            <h3>Economizar tempo</h3>
+            <p>Menos tempo buscando referencia e mais tempo bordando.</p>
+          </article>
+          <article class="card">
+            <h3>Atender encomendas</h3>
+            <p>Tenha opcoes para mostrar quando alguem pedir uma ideia.</p>
+          </article>
+          <article class="card">
+            <h3>Comecar sem complicar</h3>
+            <p>Escolha modelos simples ou mais detalhados conforme sua experiencia.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section receive">
+      <div class="wrap">
+        <h2>O que chega para voce</h2>
+        <p class="sublead">Um material direto, pratico e pronto para usar: recebeu o acesso, abriu o PDF, escolheu o grafico e imprimiu.</p>
+        <div class="receive-grid">
+          <article class="card">
+            <h3>Pack 600 Graficos de Ponto Cruz</h3>
+            <p>Um pack digital simples de usar, feito para voce transformar ideias em bordados sem complicacao.</p>
+            <ul class="check-list">
+              <li><span class="check">✓</span><span>5 apostilas digitais em PDF.</span></li>
+              <li><span class="check">✓</span><span>Mais de 600 graficos de ponto cruz.</span></li>
+              <li><span class="check">✓</span><span>Arquivos para salvar, consultar e imprimir.</span></li>
+              <li><span class="check">✓</span><span>Modelos organizados para encontrar rapido.</span></li>
+              <li><span class="check">✓</span><span>Acesso pelo celular, computador ou tablet.</span></li>
+              <li><span class="check">✓</span><span>Uso no mesmo dia, sem instalar nada.</span></li>
+            </ul>
+          </article>
+          <article class="card">
+            <h3>Temas dentro do pack</h3>
+            <ul class="check-list">
+              <li><span class="check">✓</span><span>Flores, rosas, frutas e elementos delicados.</span></li>
+              <li><span class="check">✓</span><span>Barrados para pano de prato e toalhas.</span></li>
+              <li><span class="check">✓</span><span>Infantil, bebe, nomes e lembrancinhas.</span></li>
+              <li><span class="check">✓</span><span>Cozinha, casa, decoracao e frases.</span></li>
+              <li><span class="check">✓</span><span>Natal, Pascoa, Dia das Maes e datas comemorativas.</span></li>
+              <li><span class="check">✓</span><span>Graficos para pecas simples e tambem para projetos mais detalhados.</span></li>
+            </ul>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section band">
+      <div class="wrap">
+        <h2>Bonus para facilitar ainda mais</h2>
+        <p class="sublead">Materiais simples para voce organizar o bordado, escolher o que fazer e transformar os graficos em pecas prontas.</p>
+        <div class="bonus-grid">
+          <article class="card bonus" data-bonus="Bonus 1">
+            <h3>Guia para organizar as linhas</h3>
+            <p>Ajuda simples para separar cores antes de comecar e evitar confusao.</p>
+            <strong>Valor: R$27 gratis</strong>
+          </article>
+          <article class="card bonus" data-bonus="Bonus 2">
+            <h3>Ideias de pecas para fazer</h3>
+            <p>Sugestoes praticas para usar os graficos em presentes e encomendas.</p>
+            <strong>Valor: R$27 gratis</strong>
+          </article>
+          <article class="card bonus" data-bonus="Bonus 3">
+            <h3>Checklist antes de bordar</h3>
+            <p>Confira tecido, linhas, agulha e impressao antes do primeiro ponto.</p>
+            <strong>Valor: R$19 gratis</strong>
+          </article>
+          <article class="card bonus" data-bonus="Bonus 4">
+            <h3>Mini guia de precificacao</h3>
+            <p>Orientacoes praticas para cobrar suas pecas sem trabalhar no prejuizo.</p>
+            <strong>Valor: R$29 gratis</strong>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="oferta" class="section price-zone">
+      <div class="wrap">
+        <h2>Escolha, compre e use hoje</h2>
+        <p class="sublead">A oferta e simples: voce paga uma vez, recebe o material digital e ja pode imprimir os graficos que quiser usar.</p>
+        <div class="offer-grid">
+          <article class="plan">
+            <h3>Plano Basico</h3>
+            <p>Para quem quer os graficos principais em PDF, prontos para imprimir.</p>
+            <ul class="check-list">
+              <li><span class="check">✓</span><span>5 apostilas em PDF.</span></li>
+              <li><span class="check">✓</span><span>Mais de 600 graficos de ponto cruz.</span></li>
+              <li><span class="check">✓</span><span>Pronto para imprimir e usar.</span></li>
+            </ul>
+            <p class="old-price">De <s>R$47,00</s> por apenas:</p>
+            <div class="price">R$19,90</div>
+            <p class="installments">Pagamento unico no Pix, cartao ou boleto.</p>
+            <a class="btn" href="https://pay.wiapy.com/9IRM_30qxx1">Quero somente o basico</a>
+          </article>
+
+          <article class="plan featured">
+            <span class="popular">Mais vendido</span>
+            <div class="scarcity">Oferta completa disponivel hoje</div>
+            <h3>Plano Completo</h3>
+            <p>Para quem quer os graficos e os materiais extras para organizar melhor o bordado.</p>
+            <ul class="check-list">
+              <li><span class="check">✓</span><span>5 apostilas em PDF com mais de 600 graficos.</span></li>
+              <li><span class="check">✓</span><span>Bonus: guia de organizacao das linhas.</span></li>
+              <li><span class="check">✓</span><span>Bonus: lista de ideias para vender.</span></li>
+              <li><span class="check">✓</span><span>Bonus: checklist antes de comecar.</span></li>
+              <li><span class="check">✓</span><span>Bonus: mini guia de precificacao.</span></li>
+              <li><span class="check">✓</span><span>Garantia de 7 dias para conferir sem risco.</span></li>
+            </ul>
+            <p class="old-price">Valor total <s>R$97,00</s>. Hoje por:</p>
+            <div class="price">R$29,90</div>
+            <p class="installments">Receba tudo em PDF e use ainda hoje.</p>
+            <a class="btn" href="https://pay.wiapy.com/Ak-nnuxF0H">Quero o plano completo</a>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section band">
+      <div class="wrap">
+        <h2>O que artesas valorizam nesse tipo de material</h2>
+        <div class="testimonials">
+          <article class="card">
+            <p class="quote">"O melhor e abrir o PDF, escolher o grafico e imprimir. Fica muito mais facil comecar uma peca nova."</p>
+            <p class="person">Marcia S. - artesa</p>
+          </article>
+          <article class="card">
+            <p class="quote">"Gostei porque tem variedade e nao preciso ficar salvando imagem solta. Ja tenho os modelos organizados."</p>
+            <p class="person">Luciana R. - bordadeira</p>
+          </article>
+          <article class="card">
+            <p class="quote">"Para encomenda ajuda muito. Tenho opcoes para mostrar e consigo decidir o bordado mais rapido."</p>
+            <p class="person">Ana P. - trabalha sob encomenda</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section guarantee">
+      <div class="wrap">
+        <div class="seal">7 dias<br>de garantia</div>
+        <div>
+          <h2 style="text-align:left">Confira o material com tranquilidade</h2>
+          <p>Voce tem 7 dias para acessar os PDFs, ver os graficos e conferir se o pack faz sentido para voce. Se por qualquer motivo nao gostar, basta solicitar o reembolso dentro do prazo de garantia.</p>
+          <p>O objetivo e simples: voce precisa receber um material pratico, claro e pronto para usar nos seus bordados.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="section band">
+      <div class="wrap">
+        <h2>Como funciona o acesso</h2>
+        <div class="steps">
+          <article class="card">
+            <div class="step-number">1</div>
+            <h3>Conclua sua compra</h3>
+            <p>Escolha o plano, pague com seguranca e aguarde a confirmacao.</p>
+          </article>
+          <article class="card">
+            <div class="step-number">2</div>
+            <h3>Receba os PDFs</h3>
+            <p>O acesso digital e enviado para o seu e-mail apos a aprovacao.</p>
+          </article>
+          <article class="card">
+            <div class="step-number">3</div>
+            <h3>Escolha e imprima</h3>
+            <p>Abra as apostilas, escolha o grafico e imprima a pagina que vai usar.</p>
+          </article>
+          <article class="card">
+            <div class="step-number">4</div>
+            <h3>Comece a bordar</h3>
+            <p>Separe as linhas, acompanhe o grafico e produza sua peca no mesmo dia.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="wrap">
+        <h2>Perguntas frequentes</h2>
+        <div class="faq">
+          <details>
+            <summary>Os graficos sao fisicos ou digitais?</summary>
+            <p>O material e digital, entregue em PDF. Voce pode acessar pelo celular, computador ou tablet e imprimir em casa quando quiser.</p>
+          </details>
+          <details>
+            <summary>Serve para iniciantes no ponto cruz?</summary>
+            <p>Sim. O pack inclui modelos variados. Quem esta comecando pode escolher graficos mais simples e evoluir para desenhos com mais detalhes.</p>
+          </details>
+          <details>
+            <summary>Posso usar os graficos para vender minhas pecas?</summary>
+            <p>Sim. Voce pode usar os graficos para bordar pecas fisicas e vender seus trabalhos prontos.</p>
+          </details>
+          <details>
+            <summary>Como recebo depois da compra?</summary>
+            <p>Apos a confirmacao do pagamento, voce recebe as instrucoes de acesso no e-mail informado na compra. Depois e so abrir o PDF e usar.</p>
+          </details>
+          <details>
+            <summary>Tem garantia?</summary>
+            <p>Sim. Voce tem 7 dias de garantia para conferir o material e solicitar reembolso se ele nao fizer sentido para voce.</p>
+          </details>
+        </div>
+      </div>
+    </section>
+
+    <section class="section final-cta">
+      <div class="wrap">
+        <h2>Leve hoje 600 graficos prontos para imprimir</h2>
+        <p>Escolha seus modelos favoritos, imprima em casa e comece seu proximo bordado sem complicacao.</p>
+        <a class="btn secondary" href="https://pay.wiapy.com/Ak-nnuxF0H">Quero receber meu pack agora</a>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <p>Pack 600 Graficos de Ponto Cruz. Produto digital entregue em PDF. Este site nao e afiliado ao Facebook, Instagram, Google ou Hotmart.</p>
+  </footer>
+</body>
+</html>
